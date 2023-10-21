@@ -35,6 +35,30 @@ package com.github.strangercoug.freecasino.enums;
  * @author Jeffrey Hope <strangercoug@hotmail.com>
  */
 public enum CardRank {
-	TWO, THREE, FOUR, FIVE, SIX, SEVEN, EIGHT, NINE, TEN, JACK, QUEEN, KING,
-	ACE, JOKER
+	TWO("Two"),
+	THREE("Three"),
+	FOUR("Four"),
+	FIVE("Five"),
+	SIX("Six"),
+	SEVEN("Seven"),
+	EIGHT("Eight"),
+	NINE("Nine"),
+	TEN("Ten"),
+	JACK("Jack"),
+	QUEEN("Queen"),
+	KING("King"),
+	ACE("Ace"),
+	JOKER("Joker");
+
+	private final String name;
+
+	CardRank(String name){
+		this.name = name;
+	}
+
+	@Override
+	public String toString() {
+		return name;
+	}
+
 }
